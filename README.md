@@ -1,5 +1,5 @@
 # TicketRouter
-
+[![CI](https://github.com/anjanareddy798/Ticketrouter/actions/workflows/ci.yml/badge.svg)](https://github.com/anjanareddy798/Ticketrouter/actions/workflows/ci.yml)
 AI-powered support ticket routing system that automatically classifies incoming tickets and routes them to the right team.
 
 ## Features
