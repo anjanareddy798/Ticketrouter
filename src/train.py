@@ -430,6 +430,9 @@ def main():
             train_seconds
         )
 
+        mlflow.log_artifacts("models", artifact_path="model")
+        mlflow.log_artifact("metrics/fasttext.json")
+
         print("\nTraining completed!")
         print("Final metrics:", metrics)
         print("Model saved in:", model_dir)
